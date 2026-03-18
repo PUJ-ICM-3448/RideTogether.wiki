@@ -15,5 +15,7 @@ Puedes ver el prototipo y diseño de la aplicación en Figma:
 ---
 ## Diagramas 
 <img width="1002" height="621" alt="image" src="https://github.com/user-attachments/assets/78c9f776-a6b4-4315-9782-2609ae73a3ac" />
+
 ---
+
 <img width="870" height="668" alt="image" src="https://github.com/user-attachments/assets/dec2dd3e-1c59-478c-a41a-84ce29006b0e" />
